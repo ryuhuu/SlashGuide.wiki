@@ -1,4 +1,11 @@
 # ------------------------------ Welcome to SLASH ------------------------------
+
+> [!WARNING]
+> - Untuk versi saat ini hanya support windowed mode, jika settingan game masih fullscreen silahkan di ganti terlebih dahulu
+> - Open Menu ??? - INSERT
+> - Sebelum menggunakannya lebih baik matikan semua antivirus dan Windows Security - Cara Mematian Windows Security
+> - Jika ingin meggunakan Windows Security silahkan exclusion folder terlebih dahulu - Cara EXCLUSION Folder
+
 # Cara Pemakaian
 ## 1. Setelah mendapatkan Kunci/ membelinya, langsung pergi ke `claim-key`
 atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657373406793843
@@ -9,7 +16,7 @@ atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657
 
 ![gambar](https://github.com/user-attachments/assets/2bc9d0e2-7963-44b0-a6fc-f5f76f40f8ba)
 
-## 3. Masukkan kunci yg sudah saya berikan
+## 3. Masukkan kunci yg sudah saya berikan/ Sudah di beli
 ![gambar](https://github.com/user-attachments/assets/9a65342e-dfeb-4645-8ec8-29fdd3af09c8)
 
 > [!TIP]
@@ -57,3 +64,10 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 ## 12. Selanjutnya pilih DLL yang sudah di extrak tadi
 ![gambar](https://github.com/user-attachments/assets/1712e596-a750-438f-a922-c82922dbb586)
 
+> [!IMPORTANT]
+> Jika kalian mengalami hal seperti ini, silahkan Buka Kembali injectornya sampai bisa
+> 
+> ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
+
+# Dan WuWa SLASH siap di gunakan !!!
+![gambar](https://github.com/user-attachments/assets/9f59fd41-ad60-431f-8de9-0f7bd09e79e0)
