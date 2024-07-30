@@ -1,3 +1,6 @@
+
+![slash](https://github.com/user-attachments/assets/2531103c-25de-423d-9504-a18279e0bc4a)
+
 # ---------- Welcome to SLASH ----------
 
 # Guide for PAID VERSION
