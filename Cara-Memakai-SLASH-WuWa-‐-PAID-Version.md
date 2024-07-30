@@ -52,7 +52,7 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 ## 9. Pergi ke `download-wuwa` setelah itu Download Paling bawah/ LATEST
 ![gambar](https://github.com/user-attachments/assets/91845eed-81ef-491a-b5cd-07dbae6ae033)
 
-## 10. Extrak Semua filenya, lalu letakkan ke folder agar rapi
+## 10. Extrak Semua filenya, lalu letakkan ke folder agar rapi/ letakkan dalam Folder Exclusion
 ![gambar](https://github.com/user-attachments/assets/ba92abf3-229f-4f8d-9b45-d58adfe7ab18)
 ## Lalu Jalankan Injectornya
 
