@@ -1,4 +1,4 @@
-# ------------------------------ Welcome to SLASH ------------------------------
+# ---------- Welcome to SLASH ----------
 
 > [!WARNING]
 > - Untuk versi saat ini hanya support windowed mode, jika settingan game masih fullscreen silahkan di ganti terlebih dahulu
