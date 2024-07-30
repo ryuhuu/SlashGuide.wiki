@@ -1,5 +1,4 @@
-
-![slash](https://github.com/user-attachments/assets/2531103c-25de-423d-9504-a18279e0bc4a)
+![200slash](https://github.com/user-attachments/assets/ffa767e1-f89a-4356-8ed2-7911628c2902)
 
 # ---------- Welcome to SLASH ----------
 
