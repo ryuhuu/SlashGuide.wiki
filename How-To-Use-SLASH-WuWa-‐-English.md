@@ -1,7 +1,6 @@
 # ---------- Welcome to SLASH ----------
 
 > [!WARNING]
-> - For the current version only supports windowed mode, if the game settings are still fullscreen please change it first.
 > - Open Menu ??? - INSERT
 > - Before using it, it is better to turn off all antivirus and Windows Security - [How To Turn Off Windows Security](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-Turn-OFF-Windows-Security>)
 > - If you want to use Windows Security please exclusion folder first - [How To EXCLUSION Folder](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-EXCLUSION-Folder>)
