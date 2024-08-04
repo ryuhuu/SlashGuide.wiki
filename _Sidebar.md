@@ -1,0 +1,1 @@
+Thank you for your purchase! If you are satisfied with SLASH, please take a moment to leave a review here [SLASH Vouch](https://discord.com/channels/1265657372563607574/1265657373406793847)
