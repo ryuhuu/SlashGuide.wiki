@@ -48,20 +48,30 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 > ## Jika berhasil, bot akan mengirimkan pesan seperti ini
 > ![gambar](https://github.com/user-attachments/assets/eb25ca4b-084a-4748-ac8c-f419caae3473)
 
-## 9. Pergi ke `download-wuwa` setelah itu Download Paling bawah/ LATEST
-![gambar](https://github.com/user-attachments/assets/91845eed-81ef-491a-b5cd-07dbae6ae033)
+## 9. Pergi ke `⁠# 📗-slash-loader` setelah itu Download Paling bawah/ Versi TERBARU
+![gambar](https://github.com/user-attachments/assets/656023d6-1fcf-4bf9-beda-8695100eda75)
 
-## 10. Extrak Semua filenya, lalu letakkan ke folder agar rapi/ letakkan dalam Folder Exclusion
-![gambar](https://github.com/user-attachments/assets/ba92abf3-229f-4f8d-9b45-d58adfe7ab18)
-## Lalu Jalankan Injectornya
+## 10. Install Loader
+> [!CAUTION]
+> Normal, di tutup saja
+>
+>![gambar](https://github.com/user-attachments/assets/77cf9030-e001-44ce-9cfa-674e9f38adbd)
 
-## 11. Silahkan cari `Client-Win64-Shipping.exe` 
-## (Wuthering Waves\Wuthering Waves Game\Client\Binaries\Win64) pilih lalu Open
+## 11. **Selalu Jalankan SLASH sebagai administrator, atau atur properti selalu jalankan sebagai administrator.**
 
-![gambar](https://github.com/user-attachments/assets/05fbf5e6-bedd-4b05-ab81-3ccab3c88f22)
+Yang perlu Anda lakukan adalah :
 
-## 12. Selanjutnya pilih DLL yang sudah di extrak tadi
-![gambar](https://github.com/user-attachments/assets/1712e596-a750-438f-a922-c82922dbb586)
+> Instal SLASH ** HARUS DIJALANKAN SEBAGAI ADMINISTRATOR**
+
+> Jalankan SLASH dari pintasan di desktop atau aplikasi dari menu mulai
+
+> Pilih Game dari daftar (Hanya Wuthering Waves yang diimplementasikan, SLA berikutnya)
+
+> Klik Tombol Mulai
+
+> Loader akan terbuka, tunggu hingga ia memerintahkan Anda untuk membuka game
+
+> Buka Game Melalui Peluncur Resmi ( Jika Anda menganggap Memulai Game Dari Peluncur Resmi tidak aman, Anda dapat memulai game langsung dari folder game ( Client-Win64-Shipping.exe ).
 
 > [!IMPORTANT]
 > Jika kalian mengalami hal seperti ini, silahkan Buka Kembali injectornya sampai bisa
