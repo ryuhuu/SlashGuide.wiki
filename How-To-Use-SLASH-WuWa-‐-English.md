@@ -48,21 +48,33 @@ To check your Device HWID and link to the Key
 > ## If successful, the bot will send a message like this
 > ![gambar](https://github.com/user-attachments/assets/eb25ca4b-084a-4748-ac8c-f419caae3473)
 
-## 9. Go to `download-wuwa` after that Download LATEST
-![gambar](https://github.com/user-attachments/assets/91845eed-81ef-491a-b5cd-07dbae6ae033)
+## 9. Pergi ke `⁠# 📗-slash-loader` setelah itu Download Paling bawah/ Versi TERBARU
+![gambar](https://github.com/user-attachments/assets/656023d6-1fcf-4bf9-beda-8695100eda75)
 
-## 10. Extract all the files, then put them into a folder to be neat / put them in the Exclusion Folder
-![gambar](https://github.com/user-attachments/assets/ba92abf3-229f-4f8d-9b45-d58adfe7ab18)
-## Lalu Jalankan Injectornya
+## 10. Install Loader
+![gambar](https://github.com/user-attachments/assets/aba8ad5f-96a0-4080-8b35-9a6098f2d29d)
 
-## 11. Search for `Client-Win64-Shipping.exe`
-## (Wuthering Waves\Wuthering Waves Game\Client\Binaries\Win64) select and then Open
 
-![gambar](https://github.com/user-attachments/assets/05fbf5e6-bedd-4b05-ab81-3ccab3c88f22)
+> [!CAUTION]
+> Normal, di tutup saja
+>
+>![gambar](https://github.com/user-attachments/assets/77cf9030-e001-44ce-9cfa-674e9f38adbd)
 
-## 12. Next, select the DLL that was extracted earlier
-![gambar](https://github.com/user-attachments/assets/1712e596-a750-438f-a922-c82922dbb586)
+## 11. **Selalu Jalankan SLASH sebagai administrator, atau atur properti selalu jalankan sebagai administrator.**
 
+Yang perlu Anda lakukan adalah :
+
+> Instal SLASH ** HARUS DIJALANKAN SEBAGAI ADMINISTRATOR**
+
+> Jalankan SLASH dari pintasan di desktop atau aplikasi dari menu mulai
+
+> Pilih Game dari daftar (Hanya Wuthering Waves yang diimplementasikan, SLA berikutnya)
+
+> Klik Tombol Mulai
+
+> Loader akan terbuka, tunggu hingga ia memerintahkan Anda untuk membuka game
+
+> Buka Game Melalui Peluncur Resmi ( Jika Anda menganggap Memulai Game Dari Peluncur Resmi tidak aman, Anda dapat memulai game langsung dari folder game ( Client-Win64-Shipping.exe ).
 > [!IMPORTANT]
 > If you experience something like this, please reopen the injector until you can
 > 
