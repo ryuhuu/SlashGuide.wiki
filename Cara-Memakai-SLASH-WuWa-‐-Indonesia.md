@@ -59,24 +59,37 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 
 ## 11. **Selalu Jalankan SLASH sebagai administrator, atau atur properti selalu jalankan sebagai administrator.**
 
-Yang perlu Anda lakukan adalah :
-
-> Instal SLASH ** HARUS DIJALANKAN SEBAGAI ADMINISTRATOR**
-
-> Jalankan SLASH dari pintasan di desktop atau aplikasi dari menu mulai
-
-> Pilih Game dari daftar (Hanya Wuthering Waves yang diimplementasikan, SLA berikutnya)
-
-> Klik Tombol Mulai
-
-> Loader akan terbuka, tunggu hingga ia memerintahkan Anda untuk membuka game
-
-> Buka Game Melalui Peluncur Resmi ( Jika Anda menganggap Memulai Game Dari Peluncur Resmi tidak aman, Anda dapat memulai game langsung dari folder game ( Client-Win64-Shipping.exe ).
 
 > [!IMPORTANT]
-> Jika kalian mengalami hal seperti ini, silahkan Buka Kembali injectornya sampai bisa
+> Yang perlu Anda lakukan adalah :
+> - Selalu Jalankan SLASH sebagai administrator, atau atur properti selalu jalankan sebagai administrator.
+>
+> - Memulai SLASH dari pintasan di desktop atau aplikasi dari menu mulai
+>
+> 
+> ![gambar](https://github.com/user-attachments/assets/202a7b0d-ddd4-4944-8ba7-c55983c1f02f)
+>
+> - Pilih Game dari daftar (Hanya Wuthering Waves yang diimplementasikan, SLA berikutnya)
+>
+> - Klik Tombol Mulai
+>
+> - Loader akan terbuka, tunggu sampai ia memberitahu Anda untuk membuka permainan
+>
+> - Buka Game Melalui Peluncur Resmi ( Jika Anda menganggap Mulai Game Dari Peluncur Resmi tidak aman, Anda dapat memulai permainan langsung dari folder game ( Client-Win64-Shipping.exe ).
+> 
+> - **Centang Opsi Dx11 di bagian bawah tombol Mulai**
+> 
+> ![gambar](https://github.com/user-attachments/assets/50844941-1f5b-4e4a-bdce-d876932e3cf2)
+
+> [!WARNING]
+> - Jangan lupa matikan Antivirus, file SLASH akan dimakan oleh antivirus yang sedang berjalan
+> - Tutup / Nonaktifkan semua program yang berhubungan dengan overlay (ini akan membuat menu tidak muncul) seperti: After Burner, Riverra, Discord Overlay, Dll
+> - Jika anda mengalami hal seperti ini, silahkan buka kembali injector sampai bisa
 > 
 > ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
+> - Jika anda mengalami masalah fatal atau tidak mau menginjeksi silahkan masuk ke : Documents dan cari Slash Folder disana akan ada config.ini yang berubah nilainya menjadi 5000 
+>
+> ![gambar](https://github.com/user-attachments/assets/ab0f2f70-8ced-489d-bdff-0e725b2a9929)
 
 # Dan WuWa SLASH siap di gunakan !!!
 ![gambar](https://github.com/user-attachments/assets/9f59fd41-ad60-431f-8de9-0f7bd09e79e0)
