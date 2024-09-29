@@ -6,6 +6,9 @@
 > - Jika ingin meggunakan Windows Security silahkan exclusion folder terlebih dahulu - [Cara EXCLUSION Folder](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-EXCLUSION-Folder>)
 
 # Cara Pemakaian
+- # COPY
+![gambar](https://github.com/user-attachments/assets/813e30c1-a8fb-40f9-824e-816714adf4ed)
+
 ## 1. Setelah mendapatkan Kunci/ membelinya, langsung pergi ke `claim-key`
 atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657373406793843
 
