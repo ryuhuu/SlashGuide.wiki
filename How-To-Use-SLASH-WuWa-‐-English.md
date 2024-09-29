@@ -48,7 +48,7 @@ To check your Device HWID and link to the Key
 > ## If successful, the bot will send a message like this
 > ![gambar](https://github.com/user-attachments/assets/eb25ca4b-084a-4748-ac8c-f419caae3473)
 
-## 9. Pergi ke `⁠# 📗-slash-loader` setelah itu Download Paling bawah/ Versi TERBARU
+## 9. Go to `⁠# 📗-slash-loader` Download New Version/ Latest
 ![gambar](https://github.com/user-attachments/assets/656023d6-1fcf-4bf9-beda-8695100eda75)
 
 ## 10. Install Loader
@@ -56,29 +56,47 @@ To check your Device HWID and link to the Key
 
 
 > [!CAUTION]
-> Normal, di tutup saja
+> if it happent Normal, close it
 >
->![gambar](https://github.com/user-attachments/assets/77cf9030-e001-44ce-9cfa-674e9f38adbd)
+> ![gambar](https://github.com/user-attachments/assets/77cf9030-e001-44ce-9cfa-674e9f38adbd)
 
-## 11. **Selalu Jalankan SLASH sebagai administrator, atau atur properti selalu jalankan sebagai administrator.**
+## 11. **Always Run SLASH as administrator, or set the property always run as administrator.**
 
-Yang perlu Anda lakukan adalah :
-
-> Instal SLASH ** HARUS DIJALANKAN SEBAGAI ADMINISTRATOR**
-
-> Jalankan SLASH dari pintasan di desktop atau aplikasi dari menu mulai
-
-> Pilih Game dari daftar (Hanya Wuthering Waves yang diimplementasikan, SLA berikutnya)
-
-> Klik Tombol Mulai
-
-> Loader akan terbuka, tunggu hingga ia memerintahkan Anda untuk membuka game
-
-> Buka Game Melalui Peluncur Resmi ( Jika Anda menganggap Memulai Game Dari Peluncur Resmi tidak aman, Anda dapat memulai game langsung dari folder game ( Client-Win64-Shipping.exe ).
 > [!IMPORTANT]
-> If you experience something like this, please reopen the injector until you can
+> All you need to do is :
+> - Always Run SLASH as administrator, or set the property always run as administrator.
+>
+> - Start SLASH from shortcut on desktop or app from start menu
+>
+> 
+>![gambar](https://github.com/user-attachments/assets/202a7b0d-ddd4-4944-8ba7-c55983c1f02f)
+>
+> - Choose Game from list ( Only Wuthering Waves Implemented, SLA next )
+>
+> - Click Start Button
+>
+> - Loader will open, wait until it told you to open the game
+>
+> - Open The Game Through Official Launcher ( If you considered Start Game From Official Launcher is unsafe, you can start the game directly from the game folder ( Client-Win64-Shipping.exe ).
+> 
+> - **Tick Dx11 Option at bottom Start button**
+> 
+> ![gambar](https://github.com/user-attachments/assets/50844941-1f5b-4e4a-bdce-d876932e3cf2)
+
+
+
+>
+> [!WARNING]
+> - Dont forget turn off Antivirus, the SLASH file will be eaten by the running antivirus
+> - Close / Disabled all program that related to overlay ( it will make menu not show up ) like : After Burner, Riverra, Discord Overlay, Etc
+> - If you experience something like this, please reopen the injector until you can
 > 
 > ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
+>
+> - If you face problem fatal or wont inject goto : Documents and find Slash Folder there will be config.ini change value into 5000 
+>
+> ![gambar](https://github.com/user-attachments/assets/ab0f2f70-8ced-489d-bdff-0e725b2a9929)
+
 
 # And WuWa SLASH is ready to use !!!
 ![gambar](https://github.com/user-attachments/assets/9f59fd41-ad60-431f-8de9-0f7bd09e79e0)
