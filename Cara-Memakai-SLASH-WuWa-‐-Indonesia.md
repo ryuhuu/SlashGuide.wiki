@@ -28,7 +28,8 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 > [!CAUTION]
 > Jangan salah download
 > - Download Untuk Wuthering Wave
-![gambar](https://github.com/user-attachments/assets/d8986774-9f0d-480e-a5c5-1c11bd5980e6)
+>
+>![gambar](https://github.com/user-attachments/assets/d8986774-9f0d-480e-a5c5-1c11bd5980e6)
 
 
 ## 5. Buka File Tersebut lalu akan muncul HWID anda
