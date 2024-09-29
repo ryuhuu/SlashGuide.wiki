@@ -88,12 +88,13 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 > ![gambar](https://github.com/user-attachments/assets/50844941-1f5b-4e4a-bdce-d876932e3cf2)
 
 > [!WARNING]
+> # Jika anda mengalami masalah fatal atau tidak mau masuk menu
 > - Jangan lupa matikan Antivirus, file SLASH akan dimakan oleh antivirus yang sedang berjalan
 > - Tutup / Nonaktifkan semua program yang berhubungan dengan overlay (ini akan membuat menu tidak muncul) seperti: After Burner, Riverra, Discord Overlay, Dll
 > - Jika anda mengalami hal seperti ini, silahkan buka kembali injector sampai bisa
 > 
 > ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
-> - Jika anda mengalami masalah fatal atau tidak mau menginjeksi silahkan masuk ke : Documents dan cari Slash Folder disana akan ada config.ini yang berubah nilainya menjadi 5000 
+> - silahkan masuk ke : Documents dan cari Slash Folder disana akan ada config.ini yang berubah nilainya menjadi 5000 
 >
 > ![gambar](https://github.com/user-attachments/assets/ab0f2f70-8ced-489d-bdff-0e725b2a9929)
 
