@@ -28,6 +28,12 @@ atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657
 
 ## 4. Selanjutnya Download HWID Check
 Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
+- pergi ke channels `# ⁠📗-hwid-check-tools`
+
+![gambar](https://github.com/user-attachments/assets/16ec1a16-1456-4ade-86d0-bf6c2893e73f)
+
+- Download alatnya
+
 > [!CAUTION]
 > Jangan salah download
 > - Download Untuk Wuthering Wave
