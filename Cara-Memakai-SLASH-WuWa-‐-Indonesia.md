@@ -88,7 +88,7 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 > ![gambar](https://github.com/user-attachments/assets/50844941-1f5b-4e4a-bdce-d876932e3cf2)
 
 > [!WARNING]
-> # Jika anda mengalami masalah fatal atau tidak mau masuk menu
+> # Jika anda mengalami masalah Error/ tidak muncul
 > - Jangan lupa matikan Antivirus, file SLASH akan dimakan oleh antivirus yang sedang berjalan
 > - Tutup / Nonaktifkan semua program yang berhubungan dengan overlay (ini akan membuat menu tidak muncul) seperti: After Burner, Riverra, Discord Overlay, Dll
 > - Jika anda mengalami hal seperti ini, silahkan buka kembali injector sampai bisa
