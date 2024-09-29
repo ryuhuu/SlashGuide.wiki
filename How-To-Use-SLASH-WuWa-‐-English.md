@@ -34,8 +34,7 @@ To check your Device HWID and link to the Key
 > [!NOTE]
 > Please COPY your HWID
 
-![gambar](https://github.com/user-attachments/assets/2baa578c-27a9-432d-bccf-779c3dd88ba5)
-
+![gambar](https://github.com/user-attachments/assets/51e4b206-3766-4f4b-80b0-a50f8e402386)
 
 ## 6. Go back to `claim-key` and click Register WuWa HWID
 
