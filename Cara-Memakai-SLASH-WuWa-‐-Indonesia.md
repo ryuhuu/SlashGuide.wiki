@@ -26,13 +26,15 @@ atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657
 ## 4. Selanjutnya Download HWID Check
 Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 
-![gambar](https://github.com/user-attachments/assets/2433eea8-1a94-4ab5-b7fe-39ce4a658ba6)
+![gambar](https://github.com/user-attachments/assets/d8986774-9f0d-480e-a5c5-1c11bd5980e6)
+
 
 ## 5. Buka File Tersebut lalu akan muncul HWID anda
 > [!NOTE]
 > Silahkan COPY HWID anda
 
-![gambar](https://github.com/user-attachments/assets/fcbbbc67-c8cd-4426-b15d-d0de16d3c027)
+![gambar](https://github.com/user-attachments/assets/c267e3f0-16c2-49f3-af9d-1caf5fc941cb)
+
 
 ## 6. Lalu Kembali ke `claim-key` dan klik Register WuWa HWID
 
@@ -53,7 +55,7 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 
 ## 10. Install Loader
 > [!CAUTION]
-> Normal, di tutup saja
+> jika ini terjadi, normal di tutup saja
 >
 >![gambar](https://github.com/user-attachments/assets/77cf9030-e001-44ce-9cfa-674e9f38adbd)
 
