@@ -25,14 +25,17 @@ or you can click this link https://discord.com/channels/1265657372563607574/1265
 
 ## 4. Next Download HWID Check
 To check your Device HWID and link to the Key
-
-![gambar](https://github.com/user-attachments/assets/2433eea8-1a94-4ab5-b7fe-39ce4a658ba6)
+> [!CAUTION]
+> Don't be mistaken Download
+> - Download for Wuthering Wave
+![gambar](https://github.com/user-attachments/assets/d8986774-9f0d-480e-a5c5-1c11bd5980e6)
 
 ## 5. Open the file and your HWID will appear
 > [!NOTE]
 > Please COPY your HWID
 
-![gambar](https://github.com/user-attachments/assets/fcbbbc67-c8cd-4426-b15d-d0de16d3c027)
+![gambar](https://github.com/user-attachments/assets/2baa578c-27a9-432d-bccf-779c3dd88ba5)
+
 
 ## 6. Go back to `claim-key` and click Register WuWa HWID
 
@@ -69,7 +72,7 @@ To check your Device HWID and link to the Key
 > - Start SLASH from shortcut on desktop or app from start menu
 >
 > 
->![gambar](https://github.com/user-attachments/assets/202a7b0d-ddd4-4944-8ba7-c55983c1f02f)
+> ![gambar](https://github.com/user-attachments/assets/202a7b0d-ddd4-4944-8ba7-c55983c1f02f)
 >
 > - Choose Game from list ( Only Wuthering Waves Implemented, SLA next )
 >
