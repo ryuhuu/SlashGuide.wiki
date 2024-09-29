@@ -89,13 +89,14 @@ To check your Device HWID and link to the Key
 
 >
 > [!WARNING]
+> # If there is a problem ERROR / does not appear 
 > - Dont forget turn off Antivirus, the SLASH file will be eaten by the running antivirus
 > - Close / Disabled all program that related to overlay ( it will make menu not show up ) like : After Burner, Riverra, Discord Overlay, Etc
 > - If you experience something like this, please reopen the injector until you can
 > 
 > ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
 >
-> - If you face problem fatal or wont inject goto : Documents and find Slash Folder there will be config.ini change value into 5000 
+> - go to : Documents and find Slash Folder there will be config.ini change value into 5000 
 >
 > ![gambar](https://github.com/user-attachments/assets/ab0f2f70-8ced-489d-bdff-0e725b2a9929)
 
