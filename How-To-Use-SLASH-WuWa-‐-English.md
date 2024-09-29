@@ -6,6 +6,9 @@
 > - If you want to use Windows Security please exclusion folder first - [How To EXCLUSION Folder](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-EXCLUSION-Folder>)
 
 # How to use
+- # COPY
+![gambar](https://github.com/user-attachments/assets/813e30c1-a8fb-40f9-824e-816714adf4ed)
+
 ## 1. After getting the Key/ purchasing it, go directly to `claim-key`
 or you can click this link https://discord.com/channels/1265657372563607574/1265657373406793843
 
@@ -25,10 +28,17 @@ or you can click this link https://discord.com/channels/1265657372563607574/1265
 
 ## 4. Next Download HWID Check
 To check your Device HWID and link to the Key
+- Go to channels`# ⁠📗-hwid-check-tools`
+
+![gambar](https://github.com/user-attachments/assets/16ec1a16-1456-4ade-86d0-bf6c2893e73f)
+
+- Download Tools
+
 > [!CAUTION]
 > Don't be mistaken Download
 > - Download for Wuthering Wave
-![gambar](https://github.com/user-attachments/assets/d8986774-9f0d-480e-a5c5-1c11bd5980e6)
+>
+> ![gambar](https://github.com/user-attachments/assets/d8986774-9f0d-480e-a5c5-1c11bd5980e6)
 
 ## 5. Open the file and your HWID will appear
 > [!NOTE]
