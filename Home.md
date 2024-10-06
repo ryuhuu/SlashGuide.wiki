@@ -7,4 +7,5 @@
 ## [2. How to Use Slash Wuwa + Open Link Download](https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-To-Use-SLASH-WuWa-%E2%80%90-English) < English 
 > 
 
+Another Guide
 - ## [Cara Tambah masa aktif/ How to Extend Key Wuwa](https://github.com/ryuhuu/SlashGuide/wiki/Extend-Key)
