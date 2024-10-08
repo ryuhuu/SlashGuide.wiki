@@ -9,5 +9,5 @@
 + just click the link above, the way to use it is all the same, just different languages
 + klik saja link yang ada di atas, cara memakainya sama semua hanya berbeda bahasa
 
-Another Guide
+# Another Guide
 - ## [Cara Tambah masa aktif/ How to Extend Key Wuwa](https://github.com/ryuhuu/SlashGuide/wiki/Extend-Key)
