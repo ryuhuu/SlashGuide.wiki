@@ -94,7 +94,7 @@ To check your Device HWID and link to the Key
 > - **Tick Dx11 Option at bottom Start button**
 > 
 > ![gambar](https://github.com/user-attachments/assets/50844941-1f5b-4e4a-bdce-d876932e3cf2)
-
+> - Start game
 
 
 >
@@ -106,7 +106,7 @@ To check your Device HWID and link to the Key
 > 
 > ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
 >
-> - go to : Documents and find Slash Folder there will be config.ini change value into 5000 
+> - go to : Documents and find Slash Folder there will be `config.ini` change value into 5000 or above
 >
 > ![gambar](https://github.com/user-attachments/assets/ab0f2f70-8ced-489d-bdff-0e725b2a9929)
 
